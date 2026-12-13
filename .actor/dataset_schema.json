@@ -1,0 +1,103 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "title": "Audited URL"
+      },
+      "status": {
+        "type": "string",
+        "title": "Audit Status"
+      },
+      "compliance_score": {
+        "type": "integer",
+        "title": "Compliance Score (0-100)"
+      },
+      "grade": {
+        "type": "string",
+        "title": "Grade (A-F)"
+      },
+      "risk_level": {
+        "type": "string",
+        "title": "Risk Level"
+      },
+      "generic_green_claims_found": {
+        "type": "array",
+        "title": "Generic Green Claims"
+      },
+      "offset_neutrality_risk": {
+        "type": "boolean",
+        "title": "Offset Carbon-Neutral Risk"
+      },
+      "recognized_certifications_found": {
+        "type": "array",
+        "title": "Recognized Certifications"
+      },
+      "findings_count": {
+        "type": "integer",
+        "title": "Actionable Issues Found"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "EU EmpCo Anti-Greenwashing Audit Summary",
+      "transformation": {
+        "fields": [
+          "url",
+          "status",
+          "compliance_score",
+          "grade",
+          "risk_level",
+          "generic_green_claims_found",
+          "offset_neutrality_risk",
+          "recognized_certifications_found",
+          "findings_count"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "compliance_score": {
+            "label": "Score (0-100)",
+            "format": "number"
+          },
+          "grade": {
+            "label": "Grade",
+            "format": "text"
+          },
+          "risk_level": {
+            "label": "Risk Level",
+            "format": "text"
+          },
+          "generic_green_claims_found": {
+            "label": "Generic Green Claims",
+            "format": "array"
+          },
+          "offset_neutrality_risk": {
+            "label": "Offset Carbon-Neutral Risk",
+            "format": "boolean"
+          },
+          "recognized_certifications_found": {
+            "label": "Certifications Detected",
+            "format": "array"
+          },
+          "findings_count": {
+            "label": "Issues Found",
+            "format": "number"
+          }
+        }
+      }
+    }
+  }
+}

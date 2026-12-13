@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-empco-greenwashing-auditor",
+  "title": "EU Anti-Greenwashing (EmpCo / ECGT) Website Compliance Auditor (MCP Ready)",
+  "description": "Audit websites and e-commerce product pages for EU Empowering Consumers for the Green Transition Directive (EmpCo / ECGT Directive (EU) 2024/825, enforced Sept 27, 2026). Flags banned generic eco claims, offset-based carbon neutral claims, unverified green badges, and unsubstantiated net-zero pledges.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

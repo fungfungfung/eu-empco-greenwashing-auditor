@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU EmpCo / ECGT Anti-Greenwashing Audit Output",
+  "description": "Structured anti-greenwashing compliance scores, flagged UCPD Annex I blacklist claims, certifications, and remediation steps per URL.",
+  "type": "object",
+  "properties": {
+    "auditResults": {
+      "type": "string",
+      "title": "Anti-Greenwashing Audit Results (JSON)",
+      "description": "Dataset containing compliance scores, grades, banned eco claims, offset-based carbon neutral flags, and EmpCo remediation guidance.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=json"
+    },
+    "auditTable": {
+      "type": "string",
+      "title": "Anti-Greenwashing Summary Table (CSV)",
+      "description": "Downloadable CSV report for e-commerce teams and ESG/legal compliance agencies.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=csv"
+    }
+  }
+}

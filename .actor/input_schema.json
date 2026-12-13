@@ -1,0 +1,50 @@
+{
+  "title": "EU Anti-Greenwashing (EmpCo / ECGT) Compliance Auditor Input",
+  "description": "Screen websites, e-commerce storefronts, and product pages against the EU EmpCo / ECGT Directive (EU) 2024/825 anti-greenwashing blacklist (enforced Sept 27, 2026). Optimized for compliance agencies, e-commerce teams, and MCP AI agents.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "url": {
+      "title": "Single Website / Product URL (MCP Friendly)",
+      "type": "string",
+      "description": "A single website or product URL to audit (e.g., https://example.com). Ideal for quick MCP / AI Agent calls.",
+      "editor": "textfield",
+      "prefill": "https://example.com"
+    },
+    "urls": {
+      "title": "Bulk Website / Product URLs",
+      "type": "array",
+      "description": "List of store or product page URLs to audit in batch mode.",
+      "editor": "stringList",
+      "default": []
+    },
+    "checkSustainabilityPages": {
+      "title": "Check Linked Sustainability / ESG Pages",
+      "type": "boolean",
+      "description": "Automatically discover and inspect linked Sustainability, ESG, Impact, or Certification pages to check whether green claims are substantiated by recognized certifications or independent verification.",
+      "default": true
+    },
+    "compactOutput": {
+      "title": "Compact MCP Output (Low Token)",
+      "type": "boolean",
+      "description": "Return a concise, low-token JSON report optimized for LLM / MCP context windows. Set to false for full matched snippets and linked page metadata.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Requests",
+      "type": "integer",
+      "description": "Number of URLs to audit concurrently.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutSeconds": {
+      "title": "Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "HTTP request timeout per page in seconds.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 60
+    }
+  }
+}
