@@ -1,5 +1,7 @@
 # EU Anti-Greenwashing (EmpCo / ECGT) Website Compliance Auditor (MCP Ready)
 
+> **Quick Start ($0 to try):** Apify Free accounts include **$5/month free credit** (~250 free URL audits at $0.02/URL). Click **Start** with the prefilled demo URL (`https://www.patagonia.com`) for a full JSON report in ~5 seconds, or try our instant browser checker at https://eu-compliance-suite-api-w9d7.vercel.app/eu-ai-act-checker.
+
 Automatically audit websites, e-commerce storefronts, and product pages for compliance with the **EU Empowering Consumers for the Green Transition Directive (EmpCo / ECGT — Directive (EU) 2024/825)**, actively enforced across all EU Member States since **September 27, 2026**.
 
 EmpCo amends the EU Unfair Commercial Practices Directive (UCPD) to **outright blacklist** vague environmental claims, offset-based "carbon neutral" marketing, and self-created eco badges—with **no grace period for existing web pages or stock** and penalties reaching **at least 4% of annual turnover**.

@@ -1,6 +1,6 @@
 {
   "title": "EU Anti-Greenwashing (EmpCo / ECGT) Compliance Auditor Input",
-  "description": "Screen websites, e-commerce storefronts, and product pages against the EU EmpCo / ECGT Directive (EU) 2024/825 anti-greenwashing blacklist (enforced Sept 27, 2026). Optimized for compliance agencies, e-commerce teams, and MCP AI agents.",
+  "description": "Apify Free Plan includes $5/month credit (= 250 free URL audits at $0.02/URL) — click Start right now on the prefilled demo URL! Screen websites, e-commerce storefronts, and product pages against the EU EmpCo / ECGT Directive (EU) 2024/825 anti-greenwashing blacklist (enforced Sept 27, 2026). Optimized for compliance agencies, e-commerce teams, and MCP AI agents.",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -9,7 +9,7 @@
       "type": "string",
       "description": "A single website or product URL to audit (e.g., https://example.com). Ideal for quick MCP / AI Agent calls.",
       "editor": "textfield",
-      "prefill": "https://example.com"
+      "prefill": "https://www.patagonia.com"
     },
     "urls": {
       "title": "Bulk Website / Product URLs",
